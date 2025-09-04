@@ -1,0 +1,47 @@
+.list-item-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  background-color: #e5df97;
+}
+
+.item-name {
+  flex-grow: 1;
+  font-size: 1.3em;
+  font-weight: bold;
+}
+
+.item-controls {
+  display: flex;
+  align-items: center;
+  gap: 370px; 
+}
+
+.item-price {
+  font-size: 1.1em;
+  font-weight: 500;
+}
+
+.item-actions {
+  display: flex;
+  gap: 8px; 
+}
+
+.action-btn {
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9em;
+}
+
+.edit-input {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 5px;
+  font-size: 1em;
+  width: 100px;
+}
